@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "MirNero",
+  "short_name": "MirNero",
+  "description": "Учебные приложения: Verso, Tome и Lexis",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#141416",
+  "background_color": "#0c0c0e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
+

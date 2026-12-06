@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>MirNero — Учебные приложения</title>
+  <meta name="description" content="Три учебных инструмента на одном домене: Verso для стихотворений, Tome для учебников и Lexis для английских слов.">
+  <meta name="theme-color" content="#141416">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="MirNero">
+  <meta property="og:title" content="MirNero — Учебные приложения">
+  <meta property="og:description" content="Три учебных инструмента на одном домене: Verso, Tome и Lexis.">
+  <meta property="og:url" content="https://mirnero.bond/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <span class="brand-domain">mirnero.bond</span>
+      <button
+        type="button"
+        id="theme-toggle"
+        class="theme-toggle"
+        aria-label="Переключить тему"
+        aria-pressed="false"
+      >
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </header>
+
+    <main class="main-content">
+      <section class="intro">
+        <h1 class="intro-title">Учебные приложения</h1>
+        <p class="intro-subtitle">Три инструмента для учёбы на одном домене.</p>
+      </section>
+
+      <nav class="apps-directory" aria-label="Приложения">
+        <a class="app-row" href="https://verso.mirnero.bond">
+          <span class="app-mark" aria-hidden="true">
+            <svg viewBox="0 0 256 256">
+              <text x="128" y="190" class="verso-glyph">V</text>
+            </svg>
+          </span>
+          <span class="app-body">
+            <h2 class="app-name">Verso</h2>
+            <p class="app-description">Заучивание стихотворений наизусть: слова скрываются по одному, а ты вспоминаешь текст.</p>
+          </span>
+          <span class="app-meta">
+            <span class="app-domain">verso.mirnero.bond</span>
+            <svg class="app-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 14L14 6"></path>
+              <path d="M7 6h7v7"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a class="app-row" href="https://tome.mirnero.bond">
+          <span class="app-mark" aria-hidden="true">
+            <svg viewBox="0 0 256 256" fill="currentColor">
+              <path d="M 44 44 L 122 44 L 122 210 C 122 213.3 119.3 216 116 216 L 98 216 C 94.7 216 92 213.3 92 210 L 92 84 L 44 84 C 39.6 84 36 80.4 36 76 L 36 52 C 36 47.6 39.6 44 44 44 Z"></path>
+              <path d="M 212 44 C 216.4 44 220 47.6 220 52 L 220 76 C 220 80.4 216.4 84 212 84 L 164 84 L 164 210 C 164 213.3 161.3 216 158 216 L 140 216 C 136.7 216 134 213.3 134 210 L 134 44 L 212 44 Z"></path>
+            </svg>
+          </span>
+          <span class="app-body">
+            <h2 class="app-name">Tome</h2>
+            <p class="app-description">Школьные учебники, оглавление и расписание уроков с работой офлайн.</p>
+          </span>
+          <span class="app-meta">
+            <span class="app-domain">tome.mirnero.bond</span>
+            <svg class="app-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 14L14 6"></path>
+              <path d="M7 6h7v7"></path>
+            </svg>
+          </span>
+        </a>
+
+        <a class="app-row" href="https://lexis.mirnero.bond">
+          <span class="app-mark" aria-hidden="true">
+            <svg viewBox="0 0 256 256" fill="currentColor">
+              <path d="M 56 54 C 56 44.06 64.06 36 74 36 L 110 36 C 119.94 36 128 44.06 128 54 L 128 130 L 66 192 C 60 198 56 194 56 186 Z"></path>
+              <path d="M 78 204 L 128 154 C 133 149 139 148 146 148 L 182 148 C 192 148 200 156 200 166 L 200 200 C 200 210 192 218 182 218 L 88 218 C 78 218 72 212 78 204 Z"></path>
+            </svg>
+          </span>
+          <span class="app-body">
+            <h2 class="app-name">Lexis</h2>
+            <p class="app-description">Карточки, письменный ввод и квизы для запоминания английских слов.</p>
+          </span>
+          <span class="app-meta">
+            <span class="app-domain">lexis.mirnero.bond</span>
+            <svg class="app-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 14L14 6"></path>
+              <path d="M7 6h7v7"></path>
+            </svg>
+          </span>
+        </a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">mirnero.bond</footer>
+  </div>
+</body>
+</html>
+
