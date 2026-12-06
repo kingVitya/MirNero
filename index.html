@@ -5,20 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>MirNero — Учебные приложения</title>
   <meta name="description" content="Три учебных инструмента на одном домене: Verso для стихотворений, Tome для учебников и Lexis для английских слов.">
-  <meta name="theme-color" content="#141416">
+  <meta id="theme-color-meta" name="theme-color" content="#F7F7F5">
+  <meta name="apple-mobile-web-app-title" content="MirNero">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="MirNero">
   <meta property="og:title" content="MirNero — Учебные приложения">
   <meta property="og:description" content="Три учебных инструмента на одном домене: Verso, Tome и Lexis.">
   <meta property="og:url" content="https://mirnero.bond/">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:image" content="https://mirnero.bond/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://mirnero.bond/og.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <link rel="manifest" href="/site.webmanifest?v=2">
+  <link rel="dns-prefetch" href="https://verso.mirnero.bond">
+  <link rel="dns-prefetch" href="https://tome.mirnero.bond">
+  <link rel="dns-prefetch" href="https://lexis.mirnero.bond">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-  <script src="/theme.js"></script>
-  <link rel="stylesheet" href="/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="/theme.js?v=2"></script>
+  <link rel="stylesheet" href="/styles.css?v=2">
 </head>
 <body>
   <div class="page">
@@ -50,8 +61,8 @@
       <nav class="apps-directory" aria-label="Приложения">
         <a class="app-row" href="https://verso.mirnero.bond">
           <span class="app-mark" aria-hidden="true">
-            <svg viewBox="0 0 256 256">
-              <text x="128" y="190" class="verso-glyph">V</text>
+            <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+              <path d="M 39 54 L 105 54 L 105 66 L 87 66 L 134 172 L 181 66 L 163 66 L 163 54 L 217 54 L 217 66 L 199 66 L 136 206 L 122 206 L 57 66 L 39 66 Z"></path>
             </svg>
           </span>
           <span class="app-body">
@@ -109,7 +120,15 @@
       </nav>
     </main>
 
-    <footer class="site-footer">mirnero.bond</footer>
+    <footer class="site-footer">
+      <span class="footer-credit">Сайт создал MirNero</span>
+      <a class="footer-link" href="https://t.me/MirNero" target="_blank" rel="noopener noreferrer">
+        <svg class="footer-tg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M21.2 4.6c.4-.16.8.18.72.6l-2.9 14.3c-.08.4-.52.62-.88.42l-4.56-2.55-2.36 2.26c-.28.26-.74.12-.82-.26l-.76-3.78 9.28-8.2c.24-.22-.04-.56-.32-.4L7.26 14.2 3.1 12.82c-.42-.14-.44-.72-.02-.9L21.2 4.6Z"></path>
+        </svg>
+        <span>@MirNero</span>
+      </a>
+    </footer>
   </div>
 </body>
 </html>

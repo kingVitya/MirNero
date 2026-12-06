@@ -22,6 +22,13 @@
 
   function applyTheme(theme) {
     root.dataset.theme = theme;
+    const themeColorMeta = document.getElementById('theme-color-meta');
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute(
+        'content',
+        theme === 'dark' ? '#0C0C0E' : '#F7F7F5'
+      );
+    }
     const button = document.getElementById('theme-toggle');
     if (button) {
       const isDark = theme === 'dark';
